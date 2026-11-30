@@ -96,7 +96,7 @@ flowchart LR
 <a href="https://github.com/sinex-cloud/infrastructure-terraform-gcp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sinex-cloud&repo=infrastructure-terraform-gcp&theme=tokyonight&hide_border=true&border_radius=12" alt="infrastructure-terraform-gcp" width="49%"/></a>
 <a href="https://github.com/sinex-cloud/gcp-foundation-module"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sinex-cloud&repo=gcp-foundation-module&theme=tokyonight&hide_border=true&border_radius=12" alt="gcp-foundation-module" width="49%"/></a>
 
-- Automated Terraform plan review with a GitHub App that triggers a Cloud Run service on every pull request, runs policy checks that block risky changes such as `roles/owner` IAM grants through the Cloud Build API, and requires human approval before any apply.
+- Built an AI-assisted Terraform review: a GitHub App triggers a Cloud Run service on every pull request, Cloud Build runs the plan and policy checks that block risky changes such as `roles/owner` IAM grants, an LLM explains the plan in a PR comment, and a human approves before any apply.
 - Let routine changes (a new dataset, bucket or IAM permission) be made in a YAML file instead of Terraform code, with reusable BigQuery, Cloud Storage and IAM modules.
 - Made one part of the shared foundation upgradeable without touching the rest by versioning modules with Git tags and pinning each component to its own release.
 
